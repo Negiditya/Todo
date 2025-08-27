@@ -17,8 +17,8 @@ A simple **Todo List** application built with **React.js, Tailwind CSS, and Cont
 ---
 
 ## 📷 Demo
-👉 [Live Demo](https://your-live-demo-link.com)  
-👉 [GitHub Repo](https://github.com/your-username/todo-app)
+👉 [Live Demo](https://todo-cyan-eight.vercel.app/)  
+👉 [GitHub Repo](https://github.com/Negiditya/Todo)
 
 ---
 
@@ -33,7 +33,7 @@ A simple **Todo List** application built with **React.js, Tailwind CSS, and Cont
 ## ⚙️ Installation & Setup
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/todo-app.git
+   git clone https://github.com/Negiditya/Todo
    cd todo-app
    ```
 
